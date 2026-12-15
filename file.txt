@@ -1,1 +1,2 @@
 Version1 file
+Another text from Version1 file
